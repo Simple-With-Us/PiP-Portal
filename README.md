@@ -1,2 +1,3 @@
 # PiP-Portal
-Custom select a portion of screen of extra Mac desktop (including one that views different machine via RDP/etc), and providing customizable floating PiP cutout on different desktop of same machine.  Users can customize the look/style/translucency and maybe what happens when click on it (click through to what is underneath, switch desktops, etc).
+
+Select part of 2nd Mac desktop (maximized apps, RDP, etc).  View on main desktop in floating PiP, on iOS via low-frame-rate video sent for PiP viewing, and maybe Mac/iOS widgets.  PiP will have customizable style and translucency, and maybe options for actions on hover/click (change translucency, click under PiP, switch to that desktop, etc).
